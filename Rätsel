@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Rätsel</title>
+</head>
+<body>
+
+<h1>🎧 Höre genau zu!</h1>
+
+<audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    Dein Browser unterstützt kein Audio.
+</audio>
+
+<h2>Frage:</h2>
+<p>Was ist das geheime Wort?</p>
+
+<input type="text" id="antwort">
+<button onclick="checkAntwort()">Antwort prüfen</button>
+
+<p id="ergebnis"></p>
+
+<script>
+function checkAntwort() {
+    let antwort = document.getElementById("antwort").value;
+
+    if (antwort.toLowerCase() === "geheim") {
+        document.getElementById("ergebnis").innerText = "✅ Richtig!";
+    } else {
+        document.getElementById("ergebnis").innerText = "❌ Falsch!";
+    }
+}
+</script>
+
+</body>
+</html>
